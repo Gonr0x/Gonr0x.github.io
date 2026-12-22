@@ -1,0 +1,119 @@
+{
+  "nombre": "[YOUR NAME]",
+  "profesion": "3D Modeler",
+  "titular": "Production-ready 3D models.",
+  "subtitulo": "Modeling, PBR texturing and real-time presentation.",
+  "email": "you@email.com",
+  "cv": "",
+  "disponible": true,
+  "redes": [
+    {
+      "nombre": "ArtStation",
+      "url": "https://www.artstation.com/"
+    },
+    {
+      "nombre": "LinkedIn",
+      "url": "https://www.linkedin.com/"
+    },
+    {
+      "nombre": "Instagram",
+      "url": "https://www.instagram.com/"
+    }
+  ],
+  "sobreMi": "[Two or three sentences about you: years of experience, specialty, studios or clients you have worked with, and the projects you are looking for.]",
+  "herramientas": [
+    {
+      "grupo": "Modeling and sculpting",
+      "programas": [
+        "Blender",
+        "ZBrush",
+        "Maya"
+      ]
+    },
+    {
+      "grupo": "Texturing",
+      "programas": [
+        "Substance Painter",
+        "Substance Designer"
+      ]
+    },
+    {
+      "grupo": "Rendering and engines",
+      "programas": [
+        "Marmoset Toolbag",
+        "Unreal Engine"
+      ]
+    },
+    {
+      "grupo": "Support",
+      "programas": [
+        "RizomUV",
+        "Photoshop",
+        "PureRef"
+      ]
+    }
+  ],
+  "habilidades": [
+    "Hard surface",
+    "Organic sculpting",
+    "Retopology",
+    "UVs and texel density",
+    "Baking",
+    "PBR materials",
+    "LODs and optimization",
+    "Lighting and rendering"
+  ],
+  "servicios": [
+    {
+      "titulo": "Game assets",
+      "texto": "Engine-ready low-poly props and environments, with LODs and optimized textures."
+    },
+    {
+      "titulo": "PBR texturing",
+      "texto": "Realistic or stylized materials for your own models, with 2K or 4K maps."
+    },
+    {
+      "titulo": "Retopology and optimization",
+      "texto": "I turn scans and sculpts into clean, light meshes for real time."
+    },
+    {
+      "titulo": "Renders and visualization",
+      "texto": "Presentation images, turntables and 3D viewers for the web."
+    }
+  ],
+  "experiencia": [
+    {
+      "fechas": "[2024 — now]",
+      "titulo": "[Role] · [Studio or client]",
+      "texto": "[One line about what you did and the projects you worked on.]"
+    },
+    {
+      "fechas": "[2022 — 2024]",
+      "titulo": "[Role] · [Studio or client]",
+      "texto": "[One line about what you did and the projects you worked on.]"
+    }
+  ],
+  "formacion": [
+    {
+      "fechas": "[2018 — 2020]",
+      "titulo": "[Degree or course]",
+      "centro": "[School]"
+    }
+  ],
+  "secciones": {
+    "portadaEtiqueta": "Portfolio · 3D Modeling",
+    "trabajosTitulo": "Selected work",
+    "visorEtiqueta": "Real time",
+    "visorTitulo": "Explore a piece in 3D",
+    "visorTexto": "Rotate the model and switch channels to see how the material is built, just like in a game engine.",
+    "herramientasEtiqueta": "Tools and skills",
+    "herramientasTitulo": "What I work with",
+    "herramientasTexto": "The software I use every day and the areas I specialize in.",
+    "serviciosEtiqueta": "Services",
+    "serviciosTitulo": "What I can do for your project",
+    "serviciosTexto": "Available for freelance work and studio collaborations.",
+    "experienciaEtiqueta": "Background",
+    "experienciaTitulo": "Experience and education",
+    "sobreTitulo": "About me"
+  }
+}

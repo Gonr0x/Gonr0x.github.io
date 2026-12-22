@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal notice and privacy</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilos.css">
+<style>
+  .legal { max-width: 760px; padding: 48px 32px 96px; margin: 0 auto; }
+  .legal h1 { font-size: 44px; margin: 8px 0 32px; }
+  .legal h2 { font-size: 24px; margin: 40px 0 12px; }
+  .legal p, .legal li { color: var(--texto-2); line-height: 1.7; }
+</style>
+<script type="module">
+import { cargarDatos, rellenarComun } from './js/comun.js';
+const { perfil, legal } = await cargarDatos();
+rellenarComun(perfil);
+document.querySelectorAll('[data-legal]').forEach((n) => { n.textContent = legal[n.dataset.legal] || ''; });
+</script>
+</head>
+<body>
+<header class="cabecera"><div class="contenedor"><a href="index.html" class="logo"><span data-nombre>Portfolio</span><span>.</span></a><a href="index.html">Back to portfolio</a></div></header>
+<main class="legal">
+  <h1>Legal notice and privacy</h1>
+  <h2>Site owner</h2>
+  <p><span data-legal="titular"></span> · Tax ID (NIF): <span data-legal="nif"></span> · Address: <span data-legal="domicilio"></span> · Email: <span data-legal="correo"></span></p>
+  <p>This site is its owner's professional portfolio and shows 3D modeling work.</p>
+  <h2>Intellectual property</h2>
+  <p>All models, renders, textures and images on this site are the original work of its owner unless stated otherwise. They may not be downloaded, reproduced or used without written permission.</p>
+  <h2>Privacy</h2>
+  <ul>
+    <li>This site uses no cookies, forms, analytics or advertising tools.</li>
+    <li>Fonts and the 3D viewer are served from this site, without connecting to third-party services.</li>
+    <li>If you write to the contact email, your data is used only to reply to you and is not shared with anyone.</li>
+    <li>The site is hosted on GitHub Pages, which may log technical data about visits, such as IP addresses, for security reasons.</li>
+    <li>You can ask to access, correct or delete your data by writing to <span data-legal="correo"></span>.</li>
+  </ul>
+</main>
+<footer class="pie-pagina"><div class="contenedor"><span>Last updated: <span data-legal="fecha"></span></span></div></footer>
+</body>
+</html>

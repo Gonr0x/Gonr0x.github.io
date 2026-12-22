@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piece · 3D Portfolio</title>
+<meta name="description" content="A piece from the 3D portfolio.">
+<meta name="theme-color" content="#0E0F11">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilos.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="importmap">
+{ "imports": { "three": "./js/vendor/three/three.module.js", "three/addons/": "./js/vendor/three/addons/" } }
+</script>
+<script type="module" src="js/pieza.js"></script>
+</head>
+<body>
+<header class="cabecera">
+  <div class="contenedor">
+    <a href="index.html" class="logo"><span data-nombre>Portfolio</span><span>.</span></a>
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="index.html#trabajos">Work</a>
+      <a href="index.html#servicios">Services</a>
+      <a href="index.html#contacto">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="pieza">
+  <div class="contenedor">
+    <a class="volver" href="index.html#trabajos">← Back to work</a>
+    <div class="pieza-cabeza">
+      <div>
+        <p class="eti" id="pieza-eti"></p>
+        <h1 id="pieza-nombre">Loading…</h1>
+        <p class="texto-2" id="pieza-descripcion"></p>
+        <a class="btn btn-borde" id="pieza-artstation" style="align-self: flex-start" target="_blank" rel="noopener" hidden>View on ArtStation ↗</a>
+      </div>
+      <dl class="ficha" id="ficha"></dl>
+    </div>
+    <div id="pieza-render"></div>
+  </div>
+
+  <section class="bloque" id="bloque-turntable" hidden>
+    <div class="contenedor">
+      <div class="bloque-cabeza"><h2>Turntable</h2></div>
+      <video class="turntable" id="turntable" muted loop playsinline controls preload="metadata" aria-label="Turntable video"></video>
+    </div>
+  </section>
+
+  <section class="bloque" id="bloque-visor">
+    <div class="contenedor"><div id="pieza-visor"></div></div>
+  </section>
+
+  <section class="bloque" id="bloque-comparador" hidden>
+    <div class="contenedor">
+      <div class="bloque-cabeza"><h2 id="comparador-titulo">Comparison</h2><span class="mono" style="font-size: 14px">Slide to compare</span></div>
+      <div class="comparador" id="comparador">
+        <img id="comp-der" alt="">
+        <img id="comp-izq" class="encima" alt="">
+        <span class="linea"></span>
+        <span class="tirador" aria-hidden="true">⇆</span>
+        <span class="etiqueta izq" id="comp-eti-izq"></span>
+        <span class="etiqueta der" id="comp-eti-der"></span>
+      </div>
+      <label class="rango">Comparison position
+        <input type="range" id="comp-rango" min="0" max="100" value="50">
+      </label>
+    </div>
+  </section>
+
+  <section class="bloque" id="bloque-mapas" hidden style="padding-bottom: 96px">
+    <div class="contenedor">
+      <div class="bloque-cabeza"><h2>Texture maps</h2></div>
+      <div class="mapas" id="mapas"></div>
+    </div>
+  </section>
+</main>
+
+<nav class="navegacion-piezas" aria-label="Other pieces" id="nav-piezas">
+  <div class="contenedor">
+    <a id="anterior" href="index.html"><span>← Previous</span><strong></strong></a>
+    <a id="siguiente" href="index.html" style="text-align: right"><span>Next →</span><strong></strong></a>
+  </div>
+</nav>
+
+<footer class="pie-pagina">
+  <div class="contenedor">
+    <span>© <span id="anio">2026</span> <span data-nombre></span>. All models are original work.</span>
+    <a href="legal.html">Legal notice · Privacy</a>
+  </div>
+</footer>
+<noscript><p class="aviso">Enable JavaScript to see this piece and the 3D viewer.</p></noscript>
+</body>
+</html>

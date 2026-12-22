@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D Portfolio</title>
+<meta name="description" content="3D modeling portfolio: real-time pieces with PBR texturing.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="3D Portfolio">
+<meta property="og:description" content="Modeling, PBR texturing and real-time presentation.">
+<meta name="theme-color" content="#0E0F11">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="importmap">
+{ "imports": { "three": "./js/vendor/three/three.module.js", "three/addons/": "./js/vendor/three/addons/" } }
+</script>
+<script type="module" src="js/inicio.js"></script>
+</head>
+<body>
+<a class="solo-lectores" href="#trabajos">Skip to content</a>
+
+<header class="cabecera">
+  <div class="contenedor">
+    <a href="#top" class="logo"><span data-nombre>Portfolio</span><span>.</span></a>
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#trabajos">Work</a>
+      <a href="#visor">3D Viewer</a>
+      <a href="#herramientas">Tools</a>
+      <a href="#servicios">Services</a>
+      <a href="#experiencia">Experience</a>
+      <a href="#contacto">Contact</a>
+      <a class="btn btn-claro" data-cv href="#">Download CV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="top" class="portada" aria-roledescription="carousel" aria-label="Featured renders">
+    <div id="diapositivas"></div>
+    <div class="contenedor portada-contenido">
+      <div class="portada-texto">
+        <p class="eti" data-texto="portadaEtiqueta">Portfolio · 3D Modeling</p>
+        <h1 id="titular">Production-ready 3D models.</h1>
+        <p id="subtitulo">Modeling, PBR texturing and real-time presentation.</p>
+        <div class="acciones">
+          <a class="btn btn-primario" href="#trabajos">View work</a>
+          <a class="btn btn-borde" href="#contacto">Get in touch</a>
+        </div>
+      </div>
+      <div class="barra-carrusel">
+        <div class="leyenda" aria-live="polite">
+          <span class="mono" style="color: var(--acento)" id="diapo-num">01 / 01</span>
+          <strong id="diapo-nombre"></strong>
+          <span class="mono" id="diapo-etiquetas"></span>
+          <a id="diapo-enlace" href="#trabajos" style="font-size: 14px">View piece →</a>
+        </div>
+        <div class="controles">
+          <div id="puntos" style="display: flex"></div>
+          <button type="button" class="pastilla" id="pausa">Pause</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trabajos" class="seccion" style="border-top: 0">
+    <div class="contenedor">
+      <div class="seccion-cabeza aparece">
+        <div><h2 data-texto="trabajosTitulo">Selected work</h2></div>
+        <span class="mono" style="font-size: 14px" id="num-piezas"></span>
+      </div>
+      <div class="rejilla" id="rejilla"></div>
+    </div>
+  </section>
+
+  <section id="visor" class="seccion">
+    <div class="contenedor visor-destacado">
+      <div class="aparece">
+        <p class="eti" data-texto="visorEtiqueta">Real time</p>
+        <h2 data-texto="visorTitulo">Explore a piece in 3D</h2>
+        <p class="texto-2" data-texto="visorTexto">Rotate the model and switch channels to see how the material is built, just like in a game engine.</p>
+        <ul class="lista-guion">
+          <li>Drag to rotate, scroll or pinch to zoom</li>
+          <li>Inspect each PBR map separately</li>
+          <li>Switch to high-res textures on desktop to see the detail</li>
+        </ul>
+        <a id="enlace-destacada" href="#trabajos">See the full breakdown →</a>
+      </div>
+      <div id="visor-destacado"></div>
+    </div>
+  </section>
+
+  <section id="herramientas" class="seccion alterna">
+    <div class="contenedor">
+      <div class="seccion-cabeza aparece">
+        <div>
+          <p class="eti" data-texto="herramientasEtiqueta">Tools and skills</p>
+          <h2 data-texto="herramientasTitulo">What I work with</h2>
+          <p class="texto-2" data-texto="herramientasTexto">The software I use every day and the areas I specialize in.</p>
+        </div>
+      </div>
+      <div class="dos-paneles aparece">
+        <div class="panel ancho"><h3>Software</h3><div class="grupos" id="grupos"></div></div>
+        <div class="panel estrecho"><h3>Skills</h3><ul class="habilidades" id="habilidades"></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="seccion">
+    <div class="contenedor">
+      <div class="seccion-cabeza aparece">
+        <div>
+          <p class="eti" data-texto="serviciosEtiqueta">Services</p>
+          <h2 data-texto="serviciosTitulo">What I can do for your project</h2>
+          <p class="texto-2" id="servicios-intro" data-texto="serviciosTexto">Available for freelance work and studio collaborations.</p>
+        </div>
+        <a class="btn btn-primario" href="#contacto">Request a quote</a>
+      </div>
+      <div class="servicios aparece" id="lista-servicios"></div>
+    </div>
+  </section>
+
+  <section id="experiencia" class="seccion alterna">
+    <div class="contenedor">
+      <div class="seccion-cabeza aparece">
+        <div><p class="eti" data-texto="experienciaEtiqueta">Background</p><h2 data-texto="experienciaTitulo">Experience and education</h2></div>
+        <a class="btn btn-borde" data-cv href="#">Download CV (PDF)</a>
+      </div>
+      <div class="trayectoria aparece">
+        <div><h3>Experience</h3><div id="lista-experiencia"></div></div>
+        <div><h3>Education</h3><div id="lista-formacion"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="seccion">
+    <div class="contenedor sobre">
+      <div class="aparece">
+        <h2 style="margin-bottom: 20px" data-texto="sobreTitulo">About me</h2>
+        <p class="texto-2" id="sobre-mi"></p>
+      </div>
+      <div class="contacto aparece">
+        <p class="eti" id="disponible">Available for projects</p>
+        <a class="email" id="email" href="#">email</a>
+        <div class="redes" id="redes"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie-pagina">
+  <div class="contenedor">
+    <span>© <span id="anio">2026</span> <span data-nombre></span>. All models are original work.</span>
+    <a href="legal.html">Legal notice · Privacy</a>
+  </div>
+</footer>
+<noscript><p class="aviso">Enable JavaScript to see the portfolio and the 3D viewer.</p></noscript>
+</body>
+</html>

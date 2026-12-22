@@ -1,0 +1,266 @@
+{
+  "piezas": [
+    {
+      "id": "orbe-sci-fi",
+      "nombre": "Sci-fi orb",
+      "categoria": "Hard surface",
+      "descripcion": "Sphere of metal panels with a signal stripe. Demo piece: replace it with your own work.",
+      "software": "Generated with code",
+      "poligonos": "",
+      "texturas": "",
+      "anio": "2026",
+      "motor": "Three.js",
+      "tiempo": "",
+      "render": "piezas/orbe-sci-fi/render.jpg",
+      "miniatura": "piezas/orbe-sci-fi/miniatura.jpg",
+      "modelo": "piezas/orbe-sci-fi/modelo.p3d",
+      "modeloHD": "piezas/orbe-sci-fi/modelo-hd.p3d",
+      "destacada": true,
+      "comparador": {
+        "titulo": "Wireframe vs final render",
+        "izquierda": {
+          "imagen": "piezas/orbe-sci-fi/wireframe.jpg",
+          "etiqueta": "Wireframe"
+        },
+        "derecha": {
+          "imagen": "piezas/orbe-sci-fi/render.jpg",
+          "etiqueta": "Final render"
+        }
+      },
+      "mapas": [
+        {
+          "nombre": "Base Color",
+          "imagen": "piezas/orbe-sci-fi/mapas/base.jpg"
+        },
+        {
+          "nombre": "Normal",
+          "imagen": "piezas/orbe-sci-fi/mapas/normal.jpg"
+        },
+        {
+          "nombre": "Roughness",
+          "imagen": "piezas/orbe-sci-fi/mapas/rough.jpg"
+        },
+        {
+          "nombre": "Metallic",
+          "imagen": "piezas/orbe-sci-fi/mapas/metal.jpg"
+        },
+        {
+          "nombre": "AO",
+          "imagen": "piezas/orbe-sci-fi/mapas/ao.jpg"
+        }
+      ],
+      "artstation": "",
+      "turntable": "",
+      "resolucion": "1K",
+      "resolucionHD": "2K"
+    },
+    {
+      "id": "caja-suministros",
+      "nombre": "Supply crate",
+      "categoria": "Prop",
+      "descripcion": "Military container with painted panels and worn metal. Demo piece: replace it with your own work.",
+      "software": "Generated with code",
+      "poligonos": "",
+      "texturas": "",
+      "anio": "2026",
+      "motor": "Three.js",
+      "tiempo": "",
+      "render": "piezas/caja-suministros/render.jpg",
+      "miniatura": "piezas/caja-suministros/miniatura.jpg",
+      "modelo": "piezas/caja-suministros/modelo.p3d",
+      "comparador": {
+        "titulo": "Wireframe vs final render",
+        "izquierda": {
+          "imagen": "piezas/caja-suministros/wireframe.jpg",
+          "etiqueta": "Wireframe"
+        },
+        "derecha": {
+          "imagen": "piezas/caja-suministros/render.jpg",
+          "etiqueta": "Final render"
+        }
+      },
+      "mapas": [
+        {
+          "nombre": "Base Color",
+          "imagen": "piezas/caja-suministros/mapas/base.jpg"
+        },
+        {
+          "nombre": "Normal",
+          "imagen": "piezas/caja-suministros/mapas/normal.jpg"
+        },
+        {
+          "nombre": "Roughness",
+          "imagen": "piezas/caja-suministros/mapas/rough.jpg"
+        },
+        {
+          "nombre": "Metallic",
+          "imagen": "piezas/caja-suministros/mapas/metal.jpg"
+        },
+        {
+          "nombre": "AO",
+          "imagen": "piezas/caja-suministros/mapas/ao.jpg"
+        }
+      ],
+      "artstation": "",
+      "turntable": "",
+      "resolucion": "1K"
+    },
+    {
+      "id": "anillo-energia",
+      "nombre": "Energy ring",
+      "categoria": "Prop · Emissive",
+      "descripcion": "Ring with a glowing strip, made to test the Emissive channel. Demo piece: replace it with your own work.",
+      "software": "Generated with code",
+      "poligonos": "",
+      "texturas": "",
+      "anio": "2026",
+      "motor": "Three.js",
+      "tiempo": "",
+      "render": "piezas/anillo-energia/render.jpg",
+      "miniatura": "piezas/anillo-energia/miniatura.jpg",
+      "modelo": "piezas/anillo-energia/modelo.p3d",
+      "comparador": {
+        "titulo": "Wireframe vs final render",
+        "izquierda": {
+          "imagen": "piezas/anillo-energia/wireframe.jpg",
+          "etiqueta": "Wireframe"
+        },
+        "derecha": {
+          "imagen": "piezas/anillo-energia/render.jpg",
+          "etiqueta": "Final render"
+        }
+      },
+      "mapas": [
+        {
+          "nombre": "Base Color",
+          "imagen": "piezas/anillo-energia/mapas/base.jpg"
+        },
+        {
+          "nombre": "Normal",
+          "imagen": "piezas/anillo-energia/mapas/normal.jpg"
+        },
+        {
+          "nombre": "Roughness",
+          "imagen": "piezas/anillo-energia/mapas/rough.jpg"
+        },
+        {
+          "nombre": "Metallic",
+          "imagen": "piezas/anillo-energia/mapas/metal.jpg"
+        },
+        {
+          "nombre": "AO",
+          "imagen": "piezas/anillo-energia/mapas/ao.jpg"
+        },
+        {
+          "nombre": "Emissive",
+          "imagen": "piezas/anillo-energia/mapas/emissive.jpg"
+        }
+      ],
+      "artstation": "",
+      "turntable": "",
+      "resolucion": "1K"
+    },
+    {
+      "id": "barril-industrial",
+      "nombre": "Industrial barrel",
+      "categoria": "Prop",
+      "descripcion": "Painted barrel with bands and scratches. Demo piece: replace it with your own work.",
+      "software": "Generated with code",
+      "poligonos": "",
+      "texturas": "",
+      "anio": "2026",
+      "motor": "Three.js",
+      "tiempo": "",
+      "render": "piezas/barril-industrial/render.jpg",
+      "miniatura": "piezas/barril-industrial/miniatura.jpg",
+      "modelo": "piezas/barril-industrial/modelo.p3d",
+      "comparador": {
+        "titulo": "Wireframe vs final render",
+        "izquierda": {
+          "imagen": "piezas/barril-industrial/wireframe.jpg",
+          "etiqueta": "Wireframe"
+        },
+        "derecha": {
+          "imagen": "piezas/barril-industrial/render.jpg",
+          "etiqueta": "Final render"
+        }
+      },
+      "mapas": [
+        {
+          "nombre": "Base Color",
+          "imagen": "piezas/barril-industrial/mapas/base.jpg"
+        },
+        {
+          "nombre": "Normal",
+          "imagen": "piezas/barril-industrial/mapas/normal.jpg"
+        },
+        {
+          "nombre": "Roughness",
+          "imagen": "piezas/barril-industrial/mapas/rough.jpg"
+        },
+        {
+          "nombre": "Metallic",
+          "imagen": "piezas/barril-industrial/mapas/metal.jpg"
+        },
+        {
+          "nombre": "AO",
+          "imagen": "piezas/barril-industrial/mapas/ao.jpg"
+        }
+      ],
+      "artstation": "",
+      "turntable": "",
+      "resolucion": "1K"
+    },
+    {
+      "id": "modulo-hexagonal",
+      "nombre": "Hull module",
+      "categoria": "Hard surface",
+      "descripcion": "Hexagonal module from a ship hull. Demo piece: replace it with your own work.",
+      "software": "Generated with code",
+      "poligonos": "",
+      "texturas": "",
+      "anio": "2026",
+      "motor": "Three.js",
+      "tiempo": "",
+      "render": "piezas/modulo-hexagonal/render.jpg",
+      "miniatura": "piezas/modulo-hexagonal/miniatura.jpg",
+      "modelo": "piezas/modulo-hexagonal/modelo.p3d",
+      "comparador": {
+        "titulo": "Wireframe vs final render",
+        "izquierda": {
+          "imagen": "piezas/modulo-hexagonal/wireframe.jpg",
+          "etiqueta": "Wireframe"
+        },
+        "derecha": {
+          "imagen": "piezas/modulo-hexagonal/render.jpg",
+          "etiqueta": "Final render"
+        }
+      },
+      "mapas": [
+        {
+          "nombre": "Base Color",
+          "imagen": "piezas/modulo-hexagonal/mapas/base.jpg"
+        },
+        {
+          "nombre": "Normal",
+          "imagen": "piezas/modulo-hexagonal/mapas/normal.jpg"
+        },
+        {
+          "nombre": "Roughness",
+          "imagen": "piezas/modulo-hexagonal/mapas/rough.jpg"
+        },
+        {
+          "nombre": "Metallic",
+          "imagen": "piezas/modulo-hexagonal/mapas/metal.jpg"
+        },
+        {
+          "nombre": "AO",
+          "imagen": "piezas/modulo-hexagonal/mapas/ao.jpg"
+        }
+      ],
+      "artstation": "",
+      "turntable": "",
+      "resolucion": "1K"
+    }
+  ]
+}
